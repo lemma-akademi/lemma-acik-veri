@@ -1,0 +1,6 @@
+﻿olcut,ilan_sayisi,toplam_ilan,platform_sayisi,veri_tarihi,aciklama,kaynak_url
+kapsami_dogrulanan,96,96,5,2026-10-18,İlk liste sayfalarında LGS matematik kapsamı belirlenebilen ilanlar.,https://lemmaakademi.com/lgs-matematik-ogretmeni-bulma-platformlari
+ucret_yazili,56,96,5,2026-10-18,Ücret belirtilmiş.,https://lemmaakademi.com/lgs-matematik-ogretmeni-bulma-platformlari
+sure_yazili,40,96,5,2026-10-18,Dakika cinsinden süre açık. Yalnız saatlik denmesi yeterli görülmedi.,https://lemmaakademi.com/lgs-matematik-ogretmeni-bulma-platformlari
+ucret_ve_sure_ayni_derste,39,96,5,2026-10-18,İki bilgi aynı derse bağlanabiliyor.,https://lemmaakademi.com/lgs-matematik-ogretmeni-bulma-platformlari
+ucret_ve_sure_ayni_derste_yok,57,96,5,2026-10-18,Dakikaya göre fiyat için ek bilgi gerektiren kayıtlar.,https://lemmaakademi.com/lgs-matematik-ogretmeni-bulma-platformlari

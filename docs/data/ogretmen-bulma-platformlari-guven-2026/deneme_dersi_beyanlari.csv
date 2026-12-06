@@ -1,0 +1,15 @@
+﻿olcut,sayfa_sayisi,toplam_sayfa,aciklama,okuma_tarihi
+erisim,10,13,Seçilen sağlayıcı sayfalarının 10’u açılabildi. Erişilemeyen 3 sayfa içerik ölçümlerinin dışında.,2026-10-30
+ders_veya_gorusme_beyani,6,10,"Tanışma, ders, seviye ölçümü veya ön görüşme beyanı olan sayfalar.",2026-10-30
+ucretsiz_beyani,4,10,Ücretsiz olduğunu açıkça belirten sayfalar. Aşağıdaki iki alt türün toplamı.,2026-10-30
+ucretsiz_ders_veya_analiz,3,10,Ücretsiz ders veya seviye analizi beyanı.,2026-10-30
+ucretsiz_on_gorusme,1,10,Ücretsiz ön görüşme beyanı.,2026-10-30
+tur_ogrenciyle_ders,2,10,Tür sayımı: öğrenciyle ders.,2026-10-30
+tur_seviye_olcumu,1,10,Tür sayımı: seviye ölçümü.,2026-10-30
+tur_karma,2,10,Tür sayımı: karma.,2026-10-30
+tur_belirsiz,1,10,"Tür sayımı: beyan var, türü belirsiz.",2026-10-30
+tur_beyan_yok,4,10,Tür sayımı: ders veya görüşme hakkında beyan yok.,2026-10-30
+sure_yazili,0,10,Erişilen sayfaların hiçbirinde süre yazılı değil.,2026-10-30
+uygulayan_kisi_yazili,2,10,Dersi veya görüşmeyi kimin yürüttüğünü açıklayan sayfalar.,2026-10-30
+veliye_aktarilan_yazili,2,10,Veliye ne aktarılacağını açıklayan sayfalar.,2026-10-30
+devam_zorunlulugu_yok_beyani,2,10,Devamın isteğe bağlı olduğunu açıkça yazan sayfalar.,2026-10-30

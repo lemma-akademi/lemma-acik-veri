@@ -1,0 +1,31 @@
+﻿dosya,sutun,tip,aciklama,izinli_degerler,bos_deger_anlami
+calismalar.csv,calisma_id,string,Çalışma künyesini sonuçlara bağlayan sabit kimlik.,,
+calismalar.csv,yazarlar,string,Kaynakta yazılı tam kişi veya kurum yazar listesi.,,
+calismalar.csv,baslik,string,Kaynağın tam başlığı.,,
+calismalar.csv,yil,integer,İncelenen sürümün yayın yılı.,,
+calismalar.csv,yayin_yeri,string,"Yayıncı, dergi veya rapor serisinin adı ve künye bilgisi.",,
+calismalar.csv,doi,string,Kaydedilen sürüm için kaynakta bildirilen DOI.,,Kayda alınan sürüm için DOI belirlenemedi.
+calismalar.csv,kaynak_url,string,Makaleye veya rapora açık erişim adresi.,,Kaynakta bu sayfa için URL yok.
+calismalar.csv,okuma_tarihi,date,Makalenin veya raporun okunduğu gün.,,
+calismalar.csv,ulke,string,Çalışmanın yeri veya açıkça belirtilen alt grubun yeri.,,Coğrafi kapsam belgelenmemiş.
+calismalar.csv,sinif_duzeyi,string,Çalışmanın bildirdiği kademe veya katılımcı niteliği.,,Sınıf ya da kademe belgelenmemiş.
+calismalar.csv,orneklem,string,"Aktarıldığı şekliyle çalışma, alt grup veya katılımcı kapsamı.",,Örneklem bilgisi belgelenmemiş.
+calismalar.csv,sure,string,Programın veya gözlemin süresi ve yoğunluğu.,,Süre belgelenmemiş.
+calismalar.csv,ders_duzeni,string,"Müdahale, karşılaştırma veya rehberin tasarımı.",,
+calismalar.csv,anlamlilik,string,Yazarların verdiği anlamlılık bilgisi veya test sonucu.,,Anlamlılık bilgisi belgelenmemiş.
+calismalar.csv,dayanak,string,"Kaynakta kullanılan tablo, şekil, sayfa veya bölüm.",,
+calismalar.csv,yazar_uyarisi,string,Yazarların bulgunun yorumuna ilişkin açıklaması.,,Yazarlara açıkça bağlanan bir uyarı belgelenmemiş.
+calismalar.csv,not,string,Çalışma tasarımının yorumu için ek bilgi.,,Ek açıklama gerektiren eksik alan yok.
+sonuclar.csv,calisma_id,string,Çalışma künyesini sonuçlara bağlayan sabit kimlik.,,
+sonuclar.csv,olcum,string,"Ölçüm aracı, çıktı veya karşılaştırma.",,
+sonuclar.csv,alt_grup,string,"Sonucun ait olduğu örneklem, dönem, ders düzeni veya model.",,
+sonuclar.csv,deger,number,"Aktarılan tahmin veya betimleyici sonuç, ondalık nokta kullanılır.",,Aktarılan bulgu için ayrı büyüklük kaydedilmedi.
+sonuclar.csv,birim,string,Sayısal değerin birimi. hedges_g standartlaştırılmış etki ölçüsüdür.,,Bu sonuçta sayısal büyüklük kaydedilmediği için birim uygulanmıyor.
+sonuclar.csv,anlamlilik,string,Yazarların verdiği anlamlılık bilgisi veya test sonucu.,,Bu kayıt için değer belgelenmemiş veya alan uygulanmıyor.
+sonuclar.csv,dayanak,string,"Kaynakta kullanılan tablo, şekil, sayfa veya bölüm.",,
+VERI-SOZLUGU.csv,dosya,string,Sütunu içeren CSV dosyasının adı.,,
+VERI-SOZLUGU.csv,sutun,string,CSV sütununun tam adı.,,
+VERI-SOZLUGU.csv,tip,string,Sütunun Table Schema veri tipi.,string | integer | number | date,
+VERI-SOZLUGU.csv,aciklama,string,"Alan tanımı, birim veya okuma kuralı.",,
+VERI-SOZLUGU.csv,izinli_degerler,string,Kapalı kod listesi. Dikey çizgiyle ayrılır.,,Sabit kod listesi yok. Alan tipi ve açıklaması geçerli.
+VERI-SOZLUGU.csv,bos_deger_anlami,string,Eksik hücrenin nasıl okunacağı.,,Alan her veri satırında dolu olmalıdır.

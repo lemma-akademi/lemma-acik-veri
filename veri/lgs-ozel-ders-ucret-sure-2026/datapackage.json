@@ -1,0 +1,599 @@
+{
+  "profile": "tabular-data-package",
+  "name": "lgs-ozel-ders-ucret-sure-2026",
+  "title": "LGS özel ders ücreti ve süresi 2026",
+  "description": "Beş platformun ücret ölçüleri ve üyelik kademeleri, iki kategori aralığı ve tarihli ilan sayımları.",
+  "contributors": [
+    {
+      "title": "Lemma Akademi",
+      "role": "author"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "platform-ucret-olculeri",
+      "title": "Beş platformun fiyat ölçüleri ve tarife örnekleri",
+      "profile": "tabular-data-resource",
+      "path": "platform_ucret_olculeri.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "platform",
+            "type": "string",
+            "description": "Platformun adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "olcu_turu",
+            "type": "string",
+            "description": "Yayımlanan ölçünün türü.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "ortanca",
+                "orta_yari_alt",
+                "orta_yari_ust",
+                "en_dusuk",
+                "en_yuksek",
+                "teklif_araligi_alt",
+                "teklif_araligi_ust",
+                "uyelik_tarifesi"
+              ]
+            }
+          },
+          {
+            "name": "deger_tl",
+            "type": "number",
+            "description": "Ölçünün kaynakta verilen Türk lirası değeri.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sure_dakika",
+            "type": "integer",
+            "description": "Tutar için bildirilen süre veya dakika eşdeğeri."
+          },
+          {
+            "name": "payda",
+            "type": "integer",
+            "description": "İstatistiğin ilgili satırdaki gözlem adedi."
+          },
+          {
+            "name": "payda_birimi",
+            "type": "string",
+            "description": "Paydanın saydığı kayıt türü.",
+            "constraints": {
+              "enum": [
+                "ilan",
+                "öğretmen"
+              ]
+            }
+          },
+          {
+            "name": "kapsam",
+            "type": "string",
+            "description": "Ders, seviye, biçim veya yer kapsamı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "veri_tarihi",
+            "type": "date",
+            "description": "Platformun ölçüm veya güncelleme için yayımladığı tarih."
+          },
+          {
+            "name": "kaynak_adi",
+            "type": "string",
+            "description": "Fiyat ölçüsünün yayımlandığı sayfanın tanımı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "İlgili toplu kaynak sayfasının URL’si."
+          },
+          {
+            "name": "yontem_notu",
+            "type": "string",
+            "description": "Ölçüm veya tarife koşullarının açıklaması.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Fiyat ölçüsünün yorumuna ilişkin ek bilgi."
+          },
+          {
+            "name": "okuma_tarihi",
+            "type": "date",
+            "description": "Platform sayfasındaki kaydın okunduğu gün.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "uyelik_ay",
+            "type": "integer",
+            "description": "Ücret tarifesinin bağlı olduğu üyelik süresi, ay."
+          },
+          {
+            "name": "aylik_ders",
+            "type": "integer",
+            "description": "Ücret tarifesinin bağlı olduğu aylık ders sayısı."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "ilan-sure-dagilimi",
+      "title": "Kapsama alınan 35 ilanın dakika dağılımı",
+      "profile": "tabular-data-resource",
+      "path": "ilan_sure_dagilimi.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "sure_dakika",
+            "type": "integer",
+            "description": "İlanda açıkça yazan ders süresi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ilan_sayisi",
+            "type": "integer",
+            "description": "Bu süreyi yazan kapsam içi ilan adedi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "toplam_ilan",
+            "type": "integer",
+            "description": "Dağılımın ortak paydası. Her satırda aynıdır.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "veri_tarihi",
+            "type": "date",
+            "description": "İlan okuma tarihi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Toplu ölçümün yayımlandığı adres.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "sure-ve-ucret-birlikte",
+      "title": "İlk liste sayfalarında ücret ve ders süresi yazımı",
+      "profile": "tabular-data-resource",
+      "path": "sure_ve_ucret_birlikte.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "olcut",
+            "type": "string",
+            "description": "İlan sayımının ölçütü veya ortak evreni.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ilan_sayisi",
+            "type": "integer",
+            "description": "Ölçütü karşılayan ilan adedi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "toplam_ilan",
+            "type": "integer",
+            "description": "LGS matematik kapsamı belirlenebilen ilan adedi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "platform_sayisi",
+            "type": "integer",
+            "description": "İlk liste sayfası taranan platform adedi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "veri_tarihi",
+            "type": "date",
+            "description": "Tarama tarihi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Satırdaki sayımın kapsamı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Toplu ölçümün yayımlandığı adres.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "kategori-araliklari",
+      "title": "Armut kategori sayfalarındaki ilan aralıkları",
+      "profile": "tabular-data-resource",
+      "path": "kategori_araliklari.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "platform",
+            "type": "string",
+            "description": "Kategori sayfasının platformu.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kategori",
+            "type": "string",
+            "description": "Kategori adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aralik_alt_tl",
+            "type": "number",
+            "description": "Kategori ilan aralığının alt tutarı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aralik_ust_tl",
+            "type": "number",
+            "description": "Kategori ilan aralığının üst tutarı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ogretmen_sayisi",
+            "type": "integer",
+            "description": "Kategori sayfasında görülen öğretmen adedi. Fiyat paydası olarak kullanılmaz.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sure_dakika",
+            "type": "integer",
+            "description": "İlan bedelinin karşılığı olan dakika."
+          },
+          {
+            "name": "veri_tarihi",
+            "type": "date",
+            "description": "Kategori sayımının okuma tarihi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "İlgili toplu kaynak sayfasının URL’si."
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "sehir-ilan-ornekleri",
+      "title": "Beş şehirdeki ilan taramaları ve Tutoryum fiyat örnekleri",
+      "profile": "tabular-data-resource",
+      "path": "sehir_ilan_ornekleri.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "sehir",
+            "type": "string",
+            "description": "Yerel taramanın kenti.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "incelenen_kayit_sayisi",
+            "type": "integer",
+            "description": "Şehirde taranan ilan veya profil sayısı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "taranan_platformlar",
+            "type": "string",
+            "description": "Yerel taramada kapsanan platformlar. Dikey çizgi ile ayrılır.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ornek_platform",
+            "type": "string",
+            "description": "Örnek ücret ve sürelerin alındığı platform.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aralik_alt_tl",
+            "type": "number",
+            "description": "Örnek ücret aralığının alt ucu."
+          },
+          {
+            "name": "aralik_ust_tl",
+            "type": "number",
+            "description": "Örnek ücret aralığının üst ucu."
+          },
+          {
+            "name": "tek_ornek_tl",
+            "type": "number",
+            "description": "Aralık yerine verilen tek ücret örneği."
+          },
+          {
+            "name": "ornek_sureler_dakika",
+            "type": "string",
+            "description": "Örnek ders süreleri. Dikey çizgiyle ayrılır. Belirli bir fiyatla eşleştirilmez.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "tarama_baslangici",
+            "type": "date",
+            "description": "Ortak tarama aralığının başlangıcı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "tarama_bitisi",
+            "type": "date",
+            "description": "Ortak tarama aralığının bitişi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı."
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Toplu ölçümün yayımlandığı adres.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "ilan-eleme",
+      "title": "İlan taramasının ardışık eleme adımları ve süre eksiği",
+      "profile": "tabular-data-resource",
+      "path": "ilan_eleme.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "kayit_turu",
+            "type": "string",
+            "description": "Ardışık adım veya ek gözlem.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "eleme_adimi",
+                "ek_gozlem"
+              ]
+            }
+          },
+          {
+            "name": "olcut",
+            "type": "string",
+            "description": "Alt kümeyi tanımlayan ölçüt.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ilan_sayisi",
+            "type": "integer",
+            "description": "Ölçütteki ilan adedi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "onceki_kume_ilan_sayisi",
+            "type": "integer",
+            "description": "Ölçütün doğrudan uygulandığı ana küme."
+          },
+          {
+            "name": "veri_tarihi",
+            "type": "date",
+            "description": "İlan okuma tarihi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Alt kümenin tanımı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı."
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Toplu ölçümün yayımlandığı adres.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "veri-sozlugu",
+      "title": "Alan sözlüğü",
+      "profile": "tabular-data-resource",
+      "path": "VERI-SOZLUGU.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "dosya",
+            "type": "string",
+            "description": "Sütunu içeren CSV dosyasının adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sutun",
+            "type": "string",
+            "description": "CSV sütununun tam adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "tip",
+            "type": "string",
+            "description": "Sütunun Table Schema veri tipi.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "string",
+                "integer",
+                "number",
+                "date"
+              ]
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Alan tanımı, birim veya okuma kuralı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "izinli_degerler",
+            "type": "string",
+            "description": "Kapalı kod listesi. Dikey çizgiyle ayrılır."
+          },
+          {
+            "name": "bos_deger_anlami",
+            "type": "string",
+            "description": "Eksik hücrenin nasıl okunacağı."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "version": "1.1.0"
+}

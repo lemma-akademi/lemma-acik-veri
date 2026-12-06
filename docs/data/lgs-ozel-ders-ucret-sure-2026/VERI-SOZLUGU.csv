@@ -1,0 +1,63 @@
+﻿dosya,sutun,tip,aciklama,izinli_degerler,bos_deger_anlami
+platform_ucret_olculeri.csv,platform,string,Platformun adı.,,
+platform_ucret_olculeri.csv,olcu_turu,string,Yayımlanan ölçünün türü.,ortanca | orta_yari_alt | orta_yari_ust | en_dusuk | en_yuksek | teklif_araligi_alt | teklif_araligi_ust | uyelik_tarifesi,
+platform_ucret_olculeri.csv,deger_tl,number,Ölçünün kaynakta verilen Türk lirası değeri.,,
+platform_ucret_olculeri.csv,sure_dakika,integer,Tutar için bildirilen süre veya dakika eşdeğeri.,,Dakika birimi belgelenmemiş.
+platform_ucret_olculeri.csv,payda,integer,İstatistiğin ilgili satırdaki gözlem adedi.,,Örneklem adedi belgelenmemiş veya ölçü bir üyelik tarifesi.
+platform_ucret_olculeri.csv,payda_birimi,string,Paydanın saydığı kayıt türü.,ilan | öğretmen,Fiyat örneklemi açıklanmamış veya tarife için uygulanmıyor.
+platform_ucret_olculeri.csv,kapsam,string,"Ders, seviye, biçim veya yer kapsamı.",,
+platform_ucret_olculeri.csv,veri_tarihi,date,Platformun ölçüm veya güncelleme için yayımladığı tarih.,,Platform fiyat verisi için bir tarih yayımlamamış.
+platform_ucret_olculeri.csv,kaynak_adi,string,Fiyat ölçüsünün yayımlandığı sayfanın tanımı.,,
+platform_ucret_olculeri.csv,kaynak_url,string,İlgili toplu kaynak sayfasının URL’si.,,Kaynakta bu sayfa için URL yok.
+platform_ucret_olculeri.csv,yontem_notu,string,Ölçüm veya tarife koşullarının açıklaması.,,
+platform_ucret_olculeri.csv,not,string,Fiyat ölçüsünün yorumuna ilişkin ek bilgi.,,Ek açıklama gerektiren eksik alan yok.
+platform_ucret_olculeri.csv,okuma_tarihi,date,Platform sayfasındaki kaydın okunduğu gün.,,
+platform_ucret_olculeri.csv,uyelik_ay,integer,"Ücret tarifesinin bağlı olduğu üyelik süresi, ay.",,Satır bir üyelik tarifesini göstermiyor.
+platform_ucret_olculeri.csv,aylik_ders,integer,Ücret tarifesinin bağlı olduğu aylık ders sayısı.,,Satır bir üyelik tarifesini göstermiyor.
+ilan_sure_dagilimi.csv,sure_dakika,integer,İlanda açıkça yazan ders süresi.,,
+ilan_sure_dagilimi.csv,ilan_sayisi,integer,Bu süreyi yazan kapsam içi ilan adedi.,,
+ilan_sure_dagilimi.csv,toplam_ilan,integer,Dağılımın ortak paydası. Her satırda aynıdır.,,
+ilan_sure_dagilimi.csv,veri_tarihi,date,İlan okuma tarihi.,,
+ilan_sure_dagilimi.csv,kaynak_url,string,Toplu ölçümün yayımlandığı adres.,,
+sure_ve_ucret_birlikte.csv,olcut,string,İlan sayımının ölçütü veya ortak evreni.,,
+sure_ve_ucret_birlikte.csv,ilan_sayisi,integer,Ölçütü karşılayan ilan adedi.,,
+sure_ve_ucret_birlikte.csv,toplam_ilan,integer,LGS matematik kapsamı belirlenebilen ilan adedi.,,
+sure_ve_ucret_birlikte.csv,platform_sayisi,integer,İlk liste sayfası taranan platform adedi.,,
+sure_ve_ucret_birlikte.csv,veri_tarihi,date,Tarama tarihi.,,
+sure_ve_ucret_birlikte.csv,aciklama,string,Satırdaki sayımın kapsamı.,,
+sure_ve_ucret_birlikte.csv,kaynak_url,string,Toplu ölçümün yayımlandığı adres.,,
+kategori_araliklari.csv,platform,string,Kategori sayfasının platformu.,,
+kategori_araliklari.csv,kategori,string,Kategori adı.,,
+kategori_araliklari.csv,aralik_alt_tl,number,Kategori ilan aralığının alt tutarı.,,
+kategori_araliklari.csv,aralik_ust_tl,number,Kategori ilan aralığının üst tutarı.,,
+kategori_araliklari.csv,ogretmen_sayisi,integer,Kategori sayfasında görülen öğretmen adedi. Fiyat paydası olarak kullanılmaz.,,
+kategori_araliklari.csv,sure_dakika,integer,İlan bedelinin karşılığı olan dakika.,,Kategori sayfasında dakika bağlantısı yok.
+kategori_araliklari.csv,veri_tarihi,date,Kategori sayımının okuma tarihi.,,
+kategori_araliklari.csv,kaynak_url,string,İlgili toplu kaynak sayfasının URL’si.,,Kaynakta bu sayfa için URL yok.
+kategori_araliklari.csv,not,string,Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı.,,Ek açıklama gerektiren eksik alan yok.
+sehir_ilan_ornekleri.csv,sehir,string,Yerel taramanın kenti.,,
+sehir_ilan_ornekleri.csv,incelenen_kayit_sayisi,integer,Şehirde taranan ilan veya profil sayısı.,,
+sehir_ilan_ornekleri.csv,taranan_platformlar,string,Yerel taramada kapsanan platformlar. Dikey çizgi ile ayrılır.,,
+sehir_ilan_ornekleri.csv,ornek_platform,string,Örnek ücret ve sürelerin alındığı platform.,,
+sehir_ilan_ornekleri.csv,aralik_alt_tl,number,Örnek ücret aralığının alt ucu.,,Kaynak yalnız tek bir ücret örneği veriyor.
+sehir_ilan_ornekleri.csv,aralik_ust_tl,number,Örnek ücret aralığının üst ucu.,,Kaynak yalnız tek bir ücret örneği veriyor.
+sehir_ilan_ornekleri.csv,tek_ornek_tl,number,Aralık yerine verilen tek ücret örneği.,,Kaynak tek fiyat yerine aralık veriyor.
+sehir_ilan_ornekleri.csv,ornek_sureler_dakika,string,Örnek ders süreleri. Dikey çizgiyle ayrılır. Belirli bir fiyatla eşleştirilmez.,,
+sehir_ilan_ornekleri.csv,tarama_baslangici,date,Ortak tarama aralığının başlangıcı.,,
+sehir_ilan_ornekleri.csv,tarama_bitisi,date,Ortak tarama aralığının bitişi.,,
+sehir_ilan_ornekleri.csv,not,string,Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı.,,Ek açıklama gerektiren eksik alan yok.
+sehir_ilan_ornekleri.csv,kaynak_url,string,Toplu ölçümün yayımlandığı adres.,,
+ilan_eleme.csv,kayit_turu,string,Ardışık adım veya ek gözlem.,eleme_adimi | ek_gozlem,
+ilan_eleme.csv,olcut,string,Alt kümeyi tanımlayan ölçüt.,,
+ilan_eleme.csv,ilan_sayisi,integer,Ölçütteki ilan adedi.,,
+ilan_eleme.csv,onceki_kume_ilan_sayisi,integer,Ölçütün doğrudan uygulandığı ana küme.,,İlk adımın öncesinde sayılan bir üst küme belgelenmemiş.
+ilan_eleme.csv,veri_tarihi,date,İlan okuma tarihi.,,
+ilan_eleme.csv,aciklama,string,Alt kümenin tanımı.,,
+ilan_eleme.csv,not,string,Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı.,,Ek açıklama gerektiren eksik alan yok.
+ilan_eleme.csv,kaynak_url,string,Toplu ölçümün yayımlandığı adres.,,
+VERI-SOZLUGU.csv,dosya,string,Sütunu içeren CSV dosyasının adı.,,
+VERI-SOZLUGU.csv,sutun,string,CSV sütununun tam adı.,,
+VERI-SOZLUGU.csv,tip,string,Sütunun Table Schema veri tipi.,string | integer | number | date,
+VERI-SOZLUGU.csv,aciklama,string,"Alan tanımı, birim veya okuma kuralı.",,
+VERI-SOZLUGU.csv,izinli_degerler,string,Kapalı kod listesi. Dikey çizgiyle ayrılır.,,Sabit kod listesi yok. Alan tipi ve açıklaması geçerli.
+VERI-SOZLUGU.csv,bos_deger_anlami,string,Eksik hücrenin nasıl okunacağı.,,Alan her veri satırında dolu olmalıdır.

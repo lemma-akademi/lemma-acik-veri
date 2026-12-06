@@ -1,12 +1,10 @@
 cff-version: 1.2.0
-message: "2026 veri derlemesine atıf verirken bu künyeyi kullanın. DOI yer tutucusu yayımla birlikte güncellenir."
+message: Koleksiyon için bu künyeyi, tek veri seti için README’deki ilgili DOI’yi
+  kullanın.
+title: Lemma açık veri
 type: dataset
-version: 1.1.0
-title: "Öğretmen bulma platformlarında güven beyanları 2026"
 authors:
-  - name: "Lemma Akademi"
+- name: Lemma Akademi
 license: CC-BY-4.0
-identifiers:
-  - type: other
-    description: "DOI yer tutucusu"
-    value: "https://doi.org/10.5281/zenodo.24887871"
+repository-code: https://github.com/lemma-akademi/lemma-acik-veri
+url: https://lemma-akademi.github.io/lemma-acik-veri/

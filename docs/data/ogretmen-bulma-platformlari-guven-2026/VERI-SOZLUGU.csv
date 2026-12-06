@@ -1,0 +1,30 @@
+﻿dosya,sutun,tip,aciklama,izinli_degerler,bos_deger_anlami
+guven_matrisi.csv,platform,string,İncelenen platform.,,
+guven_matrisi.csv,olcut,string,Sayfada yanıtı aranan soru.,kimlik | diploma_belge | adli_sicil | odeme_iade | yorum_kaynagi | ucretsiz_deneme,
+guven_matrisi.csv,durum,string,"42 ölçütte 24 açık yanıt ve 18 açık yanıt bulunmayan kayıt. Kısmi yanıt, ölçütün en az bir bileşenini doğrudan açıklıyorsa açık yanıt sayılır.",platform_kontrol_ediyor | platform_sunuyor | veliye_veya_ogretmene_birakilmis | platform_beyani | sayfada_yazmiyor,
+guven_matrisi.csv,aciklama,string,Platformun beyanının kapsamı ya da okumada bulunan ilgili ayrıntı.,,Ölçüte ilişkin açıklama belgelenmemiş.
+guven_matrisi.csv,okuma_tarihi,date,Platform beyanının okunduğu tarih.,,
+guven_matrisi.csv,kaynak_url,string,Söz konusu yanıtı veya açıklamada yer alan kısmi bilgiyi içeren sayfaya bağlantı.,,Kısmi veya tam yanıt için tek bir dayanak adresi bulunmadı. İncelenen adresler okunan_sayfalar alanında listelenir.
+guven_matrisi.csv,okunan_sayfalar,string,Ölçüt için incelenen platform sayfaları. Adresler dikey çizgi ile ayrılır.,,
+guven_matrisi.csv,not,string,Yanıtın kapsamını veya ilgili sözleşme maddesini belirten ek bilgi.,,Ek açıklama gerektiren eksik alan yok.
+platform_isleyis.csv,platform,string,Platformun adı.,,
+platform_isleyis.csv,ogretmen_nasil_aranir,string,Aday öğretmenin bulunduğu veya seçildiği yol.,,
+platform_isleyis.csv,lgs_online_kategorisi,string,LGS kategorisi veya ilanı ile çevrim içi ders bilgisinin nerede görüldüğü.,,
+platform_isleyis.csv,veli_ucreti,string,Veliye yönelik erişim bedeli veya ders bedelinin nasıl belirlendiği.,,Veli ücreti veya nasıl belirlendiği belgelenmemiş.
+platform_isleyis.csv,odeme_yolu,string,Ders bedelinin nereye ödendiği veya yayımlanan çelişkili kurallar.,,Ders bedelinin tahsilat yolu belgelenmemiş.
+platform_isleyis.csv,okuma_tarihi_baslangic,date,Eylül okumasının ilk günü.,,
+platform_isleyis.csv,okuma_tarihi_bitis,date,Eylül okumasının son günü. Tek günde ilk güne eşit.,,
+platform_isleyis.csv,odeme_guncelleme_okuma_tarihi,date,Sonraki ödeme okumasının tarihi.,,Bu satır için sonradan yapılan okuma belgelenmemiş.
+platform_isleyis.csv,not,string,Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı.,,Ek açıklama gerektiren eksik alan yok.
+platform_isleyis.csv,kaynak_url,string,Platformun arama işleyişi veya LGS kategorisini açıklayan adres.,,Eylül kaydına bağlanabilen platform listesi adresi doğrulanamadı.
+deneme_dersi_beyanlari.csv,olcut,string,İçerikte aranan beyan veya erişim ölçütü.,,
+deneme_dersi_beyanlari.csv,sayfa_sayisi,integer,Ölçütü karşılayan sayfa adedi.,,
+deneme_dersi_beyanlari.csv,toplam_sayfa,integer,"Erişim için seçilen, beyanlar için erişilen sayfa sayısı.",,
+deneme_dersi_beyanlari.csv,aciklama,string,Ölçütün veya paydanın açılımı.,,
+deneme_dersi_beyanlari.csv,okuma_tarihi,date,Sağlayıcı sayfalarının tarandığı tarih.,,
+VERI-SOZLUGU.csv,dosya,string,Sütunu içeren CSV dosyasının adı.,,
+VERI-SOZLUGU.csv,sutun,string,CSV sütununun tam adı.,,
+VERI-SOZLUGU.csv,tip,string,Sütunun Table Schema veri tipi.,string | integer | number | date,
+VERI-SOZLUGU.csv,aciklama,string,"Alan tanımı, birim veya okuma kuralı.",,
+VERI-SOZLUGU.csv,izinli_degerler,string,Kapalı kod listesi. Dikey çizgiyle ayrılır.,,Sabit kod listesi yok. Alan tipi ve açıklaması geçerli.
+VERI-SOZLUGU.csv,bos_deger_anlami,string,Eksik hücrenin nasıl okunacağı.,,Alan her veri satırında dolu olmalıdır.

@@ -1,0 +1,292 @@
+{
+  "profile": "tabular-data-package",
+  "name": "birebir-matematik-dersi-arastirma-kaniti",
+  "title": "Birebir matematik dersi araştırma kanıtı",
+  "description": "Matematik desteği araştırmalarının, kanıt özetlerinin ve tasarım rehberinin künyeleri ile kaynaklara bağlanan ayrı sonuçlar.",
+  "contributors": [
+    {
+      "title": "Lemma Akademi",
+      "role": "author"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "calismalar",
+      "title": "Çalışmaların, derlemelerin ve tasarım rehberinin künyeleri",
+      "profile": "tabular-data-resource",
+      "path": "calismalar.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "calisma_id",
+            "type": "string",
+            "description": "Çalışma künyesini sonuçlara bağlayan sabit kimlik.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "yazarlar",
+            "type": "string",
+            "description": "Kaynakta yazılı tam kişi veya kurum yazar listesi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "baslik",
+            "type": "string",
+            "description": "Kaynağın tam başlığı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "yil",
+            "type": "integer",
+            "description": "İncelenen sürümün yayın yılı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "yayin_yeri",
+            "type": "string",
+            "description": "Yayıncı, dergi veya rapor serisinin adı ve künye bilgisi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "Kaydedilen sürüm için kaynakta bildirilen DOI."
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Makaleye veya rapora açık erişim adresi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "okuma_tarihi",
+            "type": "date",
+            "description": "Makalenin veya raporun okunduğu gün.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ulke",
+            "type": "string",
+            "description": "Çalışmanın yeri veya açıkça belirtilen alt grubun yeri."
+          },
+          {
+            "name": "sinif_duzeyi",
+            "type": "string",
+            "description": "Çalışmanın bildirdiği kademe veya katılımcı niteliği."
+          },
+          {
+            "name": "orneklem",
+            "type": "string",
+            "description": "Aktarıldığı şekliyle çalışma, alt grup veya katılımcı kapsamı."
+          },
+          {
+            "name": "sure",
+            "type": "string",
+            "description": "Programın veya gözlemin süresi ve yoğunluğu."
+          },
+          {
+            "name": "ders_duzeni",
+            "type": "string",
+            "description": "Müdahale, karşılaştırma veya rehberin tasarımı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "anlamlilik",
+            "type": "string",
+            "description": "Yazarların verdiği anlamlılık bilgisi veya test sonucu."
+          },
+          {
+            "name": "dayanak",
+            "type": "string",
+            "description": "Kaynakta kullanılan tablo, şekil, sayfa veya bölüm.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "yazar_uyarisi",
+            "type": "string",
+            "description": "Yazarların bulgunun yorumuna ilişkin açıklaması."
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Çalışma tasarımının yorumu için ek bilgi."
+          }
+        ],
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": "calisma_id"
+      }
+    },
+    {
+      "name": "sonuclar",
+      "title": "Çalışmalardaki ayrı gözlem ve etki sonuçları",
+      "profile": "tabular-data-resource",
+      "path": "sonuclar.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "calisma_id",
+            "type": "string",
+            "description": "Çalışma künyesini sonuçlara bağlayan sabit kimlik.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "olcum",
+            "type": "string",
+            "description": "Ölçüm aracı, çıktı veya karşılaştırma.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "alt_grup",
+            "type": "string",
+            "description": "Sonucun ait olduğu örneklem, dönem, ders düzeni veya model.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "deger",
+            "type": "number",
+            "description": "Aktarılan tahmin veya betimleyici sonuç, ondalık nokta kullanılır."
+          },
+          {
+            "name": "birim",
+            "type": "string",
+            "description": "Sayısal değerin birimi. hedges_g standartlaştırılmış etki ölçüsüdür."
+          },
+          {
+            "name": "anlamlilik",
+            "type": "string",
+            "description": "Yazarların verdiği anlamlılık bilgisi veya test sonucu."
+          },
+          {
+            "name": "dayanak",
+            "type": "string",
+            "description": "Kaynakta kullanılan tablo, şekil, sayfa veya bölüm.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": [
+          "calisma_id",
+          "olcum",
+          "alt_grup"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "calisma_id",
+            "reference": {
+              "resource": "calismalar",
+              "fields": "calisma_id"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "veri-sozlugu",
+      "title": "Alan sözlüğü",
+      "profile": "tabular-data-resource",
+      "path": "VERI-SOZLUGU.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "dosya",
+            "type": "string",
+            "description": "Sütunu içeren CSV dosyasının adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sutun",
+            "type": "string",
+            "description": "CSV sütununun tam adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "tip",
+            "type": "string",
+            "description": "Sütunun Table Schema veri tipi.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "string",
+                "integer",
+                "number",
+                "date"
+              ]
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Alan tanımı, birim veya okuma kuralı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "izinli_degerler",
+            "type": "string",
+            "description": "Kapalı kod listesi. Dikey çizgiyle ayrılır."
+          },
+          {
+            "name": "bos_deger_anlami",
+            "type": "string",
+            "description": "Eksik hücrenin nasıl okunacağı."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "version": "1.1.0"
+}
