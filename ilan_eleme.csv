@@ -1,0 +1,7 @@
+﻿kayit_turu,olcut,ilan_sayisi,onceki_kume_ilan_sayisi,veri_tarihi,aciklama,not,kaynak_url
+eleme_adimi,acilan,87,,2026-09-22,Beş platformda tek tek açılmış ilanlar.,,https://lemmaakademi.com/lgs-matematik-ozel-ders-ucretleri
+eleme_adimi,ucret_ve_sure_var,38,87,2026-09-22,Hem fiyat hem ders süresi yazılı.,,https://lemmaakademi.com/lgs-matematik-ozel-ders-ucretleri
+eleme_adimi,kapsam_ici,35,38,2026-09-22,İki bilgisi de yazılı olanlar arasındaki kapsam içi ilanlar.,,https://lemmaakademi.com/lgs-matematik-ozel-ders-ucretleri
+eleme_adimi,60_dakika_birebir,26,35,2026-09-22,60 dakika birebir ders için ücret bildiren kapsam içi ilanlar.,,https://lemmaakademi.com/lgs-matematik-ozel-ders-ucretleri
+eleme_adimi,yalniz_lgs,14,26,2026-09-22,60 dakikalık birebir ilanlar içinde yalnız LGS üzerinde çalışanlara ait olanlar.,,https://lemmaakademi.com/lgs-matematik-ozel-ders-ucretleri
+ek_gozlem,sure_yazmiyor,49,87,2026-09-22,Açılan ilanların tamamı içindeki süre bilgisi bulunmayanlar.,,https://lemmaakademi.com/lgs-matematik-ozel-ders-ucretleri

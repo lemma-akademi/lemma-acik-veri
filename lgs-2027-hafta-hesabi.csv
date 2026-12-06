@@ -1,0 +1,6 @@
+baslangic_tarihi,sinav_tarihi,hafta_sayisi,haftada_1_ders_toplam,haftada_2_ders_toplam,haftada_3_ders_toplam,haftada_4_ders_toplam,haftada_5_ders_toplam,not
+2026-12-07,2027-06-13,27,27,54,81,108,135,Takvim örneği. Sınav haftası dahil.
+2027-01-04,2027-06-13,23,23,46,69,92,115,Takvim örneği. Sınav haftası dahil.
+2027-02-08,2027-06-13,18,18,36,54,72,90,Takvim örneği. Sınav haftası dahil.
+2027-03-01,2027-06-13,15,15,30,45,60,75,Takvim örneği. Sınav haftası dahil.
+,2027-06-13,,,,,,,"Kendi başlangıcınızı yazın. Başlangıç haftasından sınav haftasına kadar Pazartesi–Pazar haftalarını iki uç dahil sayın. Toplam ders, hafta sayısı ile haftalık ders sayısının çarpımıdır."

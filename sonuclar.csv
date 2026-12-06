@@ -1,0 +1,32 @@
+﻿calisma_id,olcum,alt_grup,deger,birim,anlamlilik,dayanak
+C01,Birleşik öğrenme etkisi,Tüm deneysel çalışmalar,0.37,standart_sapma,p < 0.01,"Tablo 2, tüm çalışmalar"
+C01,Okul sonrası ile okul saatindeki programların etki farkı,Eğitmen türü kontrolü olmayan model,-0.20,standart_sapma,p < 0.05. Eğitmen türü eklenince anlamlı değil.,"Tablo 4, After School satırı"
+C02,Birleşik okuma ve matematik etkisi,"Çevrim içi, tam örneklem",0.065,standart_sapma,%5 düzeyinde anlamlı,Tablo 11a Panel A sütun 2
+C02,Birleşik okuma ve matematik etkisi,"Yüz yüze, tam örneklem",0.438,standart_sapma,Tabloda istatistiksel olarak anlamlı işaretlenmiş.,Tablo 11a Panel A sütun 1
+C02,Birleşik okuma ve matematik etkisi,"ABD, toplam 15–29 saat, standart testler, 2010 sonrası ve uç değerler hariç",0.412,standart_sapma,Tabloda istatistiksel olarak anlamlı işaretlenmiş.,Tablo 11b Panel C sütun 6
+C03,Bileşik matematik göstergesi,"2020, haftada 3 saat birebir",0.225,standart_sapma,,"Tablo 2 Panel B sütun 6, Şekil 1"
+C03,Bileşik matematik göstergesi,"2022, haftada 3 saat birebir",0.202,standart_sapma,,"Tablo 3 Panel B sütun 6, Şekil 1"
+C03,Araştırma ekibinin standart matematik testi,"2020, haftada 3 saat birebir",0.157,standart_sapma,%5 düzeyinde anlamlı,"Tablo 2 Panel B sütun 5, Şekil 1"
+C03,Araştırma ekibinin standart matematik testi,"2022, haftada 3 saat birebir",0.207,standart_sapma,%5 düzeyinde anlamlı,"Tablo 3 Panel B sütun 5, Şekil 1"
+C03,"Haftada 6 saatin 3 saate ek etkisi, bileşik matematik göstergesi","2020, yoğun destek ataması",0.280,standart_sapma,,"Tablo 2 Panel B sütun 6, Intense Treatment"
+C04,Standart matematik testi,Rastgele atamaya göre,0.262,standart_sapma,Düzeltilmiş p = 0.066,Tablo 3 sütun 1
+C04,Yıl sonu matematik notu,Rastgele atamaya göre,0.48,standart_sapma,Düzeltilmiş p = 0.0248,"Bölüm 6.1. Tablo 3 sütun 2, 0.846 not puanı."
+C05,iReady matematik testi,"Tam örneklem, atamaya göre",0.068,standart_sapma,Anlamlı değil,"Tablo 1 sütun 2, tam örneklem ITT"
+C05,Illinois Assessment of Readiness matematik testi,"Tam örneklem, atamaya göre",0.077,standart_sapma,Anlamlı değil,"Tablo 1 sütun 3, tam örneklem ITT"
+C06,EXPLORE ve PLAN matematik testi,"İlk deney, atamaya göre",0.082,standart_sapma,Anlamlı,Tablo 3 ve bölüm IV.A
+C06,EXPLORE ve PLAN matematik testi,"İlk deney, en az bir derse katılım tahmini",0.16,standart_sapma,Anlamlı,Tablo 3 ve bölüm IV.A
+C06,EXPLORE ve PLAN matematik testi,"İkinci deney, en az bir derse katılım tahmini",0.37,standart_sapma,Anlamlı,Tablo 4 ve bölüm IV.A
+C07,Tüm dersleri kapsayan LGS denemesinde grup ortalaması,Kurs öncesi,287.55,lgs_deneme_puani,,"Tablo 2, ön test"
+C07,Tüm dersleri kapsayan LGS denemesinde grup ortalaması,Kurs sonrası,322.76,lgs_deneme_puani,,"Tablo 2, son test"
+C07,Tüm dersleri kapsayan LGS denemesinde eşleştirilmiş ön test–son test farkı,Aynı 106 öğrenci,,,p < 0.05,"Tablo 2, eşleştirilmiş t testi"
+C08,Matematiksel yetkinlik ölçeği puanı farkı,Matematik özel dersi alan ve almayan öğrenciler,,,p = 0.418,"Tablo 3, s. 225"
+C09,Hane geliri ile özel ders alma olasılığı arasındaki ilişki,Üniversite sınavına başvuranlar,,,Pozitif ve anlamlı,Bölüm 5.1 ve Tablo 7
+C10,Üniversiteye yerleşme olasılığı farkı,"Herhangi bir özel ders, çekirdek eşleştirme",8.4,yuzde_puani,Anlamlı. Gözlenmeyen seçilime duyarlı.,Bölüm 3.2.2 ve Tablo 6 Panel I
+C12,Matematikte ortalama ek öğrenme ilerlemesi,"Birebir öğretim, matematik alt grubu",2,ay,,Behind the average bölümü
+C13,GCSE matematik notu,"KS4 tüm öğrenciler, öğrenci düzeyi model",-0.014,hedges_g,p = 0.456,"Tablo 5, s. 45, Pupil-level KS4 All pupils"
+C14,Matematikte ortalama ek öğrenme ilerlemesi,"Küçük grup öğretimi, matematik alt grubu",3,ay,,Behind the average bölümü
+C15,Okuma ve matematik başarısında olumlu etki görülen ilçe-yıl koşulu,Ortalama ders saati 30 saatin üzerindeki ilçe ve yıllar,,,Olumlu etkiler ilgili ilçe-yıl gruplarında görülüyor.,"Tablo 3, Şekil 1 ve s. 14 (açık PDF)"
+C16,Standart matematik son test puanı farkı,"Birebir ile üç öğrenci, kovaryatlı model",0.14,standart_sapma,Anlamlı değil,Tablo 2 sütun 2
+C16,Matematik büyüme yüzdelik sırası farkı,"Birebir ile üç öğrenci, kovaryatlı model",8.10,yuzdelik_sira_puani,p < 0.10,Tablo 2 sütun 4
+C17,MAP matematik testi farkı,"İki öğrenci, haftada iki oturum, kontrol grubuna göre",0.23,standart_sapma,p = 0.004,Bölüm 4 ve Tablo 2 sütun 1
+C17,MAP matematik testi farkı,"Üç öğrenci, haftada üç oturum, kontrol grubuna göre",0.421,rit_puani,p = 0.696,Tablo 2 sütun 1

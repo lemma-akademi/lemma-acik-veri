@@ -1,0 +1,314 @@
+{
+  "profile": "tabular-data-package",
+  "name": "ogretmen-bulma-platformlari-guven-2026",
+  "title": "Öğretmen bulma platformlarında güven beyanları 2026",
+  "description": "Yedi platform, altı ölçüt, 24 açık yanıt ve 18 açık yanıt bulunmayan kayıt. Ayrıca öğretmen arama işleyişi ve deneme dersi beyanı sayımları.",
+  "contributors": [
+    {
+      "title": "Lemma Akademi",
+      "role": "author"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "guven-matrisi",
+      "title": "Yedi platformda altı kontrol sorusuna verilen açık veya kısmi yanıtlar",
+      "profile": "tabular-data-resource",
+      "path": "guven_matrisi.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "platform",
+            "type": "string",
+            "description": "İncelenen platform.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "olcut",
+            "type": "string",
+            "description": "Sayfada yanıtı aranan soru.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "kimlik",
+                "diploma_belge",
+                "adli_sicil",
+                "odeme_iade",
+                "yorum_kaynagi",
+                "ucretsiz_deneme"
+              ]
+            }
+          },
+          {
+            "name": "durum",
+            "type": "string",
+            "description": "42 ölçütte 24 açık yanıt ve 18 açık yanıt bulunmayan kayıt. Kısmi yanıt, ölçütün en az bir bileşenini doğrudan açıklıyorsa açık yanıt sayılır.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "platform_kontrol_ediyor",
+                "platform_sunuyor",
+                "veliye_veya_ogretmene_birakilmis",
+                "platform_beyani",
+                "sayfada_yazmiyor"
+              ]
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Platformun beyanının kapsamı ya da okumada bulunan ilgili ayrıntı."
+          },
+          {
+            "name": "okuma_tarihi",
+            "type": "date",
+            "description": "Platform beyanının okunduğu tarih.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Söz konusu yanıtı veya açıklamada yer alan kısmi bilgiyi içeren sayfaya bağlantı."
+          },
+          {
+            "name": "okunan_sayfalar",
+            "type": "string",
+            "description": "Ölçüt için incelenen platform sayfaları. Adresler dikey çizgi ile ayrılır.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Yanıtın kapsamını veya ilgili sözleşme maddesini belirten ek bilgi."
+          }
+        ],
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": [
+          "platform",
+          "olcut"
+        ]
+      }
+    },
+    {
+      "name": "platform-isleyis",
+      "title": "Öğretmeni velinin seçtiği on platformun arama düzeni ve ödeme bilgisi",
+      "profile": "tabular-data-resource",
+      "path": "platform_isleyis.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "platform",
+            "type": "string",
+            "description": "Platformun adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ogretmen_nasil_aranir",
+            "type": "string",
+            "description": "Aday öğretmenin bulunduğu veya seçildiği yol.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "lgs_online_kategorisi",
+            "type": "string",
+            "description": "LGS kategorisi veya ilanı ile çevrim içi ders bilgisinin nerede görüldüğü.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "veli_ucreti",
+            "type": "string",
+            "description": "Veliye yönelik erişim bedeli veya ders bedelinin nasıl belirlendiği."
+          },
+          {
+            "name": "odeme_yolu",
+            "type": "string",
+            "description": "Ders bedelinin nereye ödendiği veya yayımlanan çelişkili kurallar."
+          },
+          {
+            "name": "okuma_tarihi_baslangic",
+            "type": "date",
+            "description": "Eylül okumasının ilk günü.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "okuma_tarihi_bitis",
+            "type": "date",
+            "description": "Eylül okumasının son günü. Tek günde ilk güne eşit.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "odeme_guncelleme_okuma_tarihi",
+            "type": "date",
+            "description": "Sonraki ödeme okumasının tarihi."
+          },
+          {
+            "name": "not",
+            "type": "string",
+            "description": "Eksik veya uygulanmayan alanın gerekçesi ve varsa kapsam ayrıntısı."
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "description": "Platformun arama işleyişi veya LGS kategorisini açıklayan adres."
+          }
+        ],
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": "platform"
+      }
+    },
+    {
+      "name": "deneme-dersi-beyanlari",
+      "title": "Erişim ve ücretsiz deneme, analiz ya da görüşme beyanı sayımları",
+      "profile": "tabular-data-resource",
+      "path": "deneme_dersi_beyanlari.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "olcut",
+            "type": "string",
+            "description": "İçerikte aranan beyan veya erişim ölçütü.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sayfa_sayisi",
+            "type": "integer",
+            "description": "Ölçütü karşılayan sayfa adedi.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "toplam_sayfa",
+            "type": "integer",
+            "description": "Erişim için seçilen, beyanlar için erişilen sayfa sayısı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Ölçütün veya paydanın açılımı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "okuma_tarihi",
+            "type": "date",
+            "description": "Sağlayıcı sayfalarının tarandığı tarih.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "veri-sozlugu",
+      "title": "Alan sözlüğü",
+      "profile": "tabular-data-resource",
+      "path": "VERI-SOZLUGU.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "dosya",
+            "type": "string",
+            "description": "Sütunu içeren CSV dosyasının adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sutun",
+            "type": "string",
+            "description": "CSV sütununun tam adı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "tip",
+            "type": "string",
+            "description": "Sütunun Table Schema veri tipi.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "string",
+                "integer",
+                "number",
+                "date"
+              ]
+            }
+          },
+          {
+            "name": "aciklama",
+            "type": "string",
+            "description": "Alan tanımı, birim veya okuma kuralı.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "izinli_degerler",
+            "type": "string",
+            "description": "Kapalı kod listesi. Dikey çizgiyle ayrılır."
+          },
+          {
+            "name": "bos_deger_anlami",
+            "type": "string",
+            "description": "Eksik hücrenin nasıl okunacağı."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "version": "1.1.0"
+}
