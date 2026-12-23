@@ -1,0 +1,59 @@
+tablo,platform,kontrol_sorusu,kod,hesap_acik_cevap,arama_yolu,odeme_bilgisi,ucret_alt_tl,ucret_orta_tl,ucret_ust_tl,ders_suresi_dk,ucret_olcusu,kaynak_sayfa,tarih
+guven,Tutoryum,kimlik,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Tutoryum,belge,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Tutoryum,adli_sicil,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Tutoryum,odeme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Tutoryum,yorum,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Tutoryum,deneme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ders Alanı,kimlik,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ders Alanı,belge,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ders Alanı,adli_sicil,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ders Alanı,odeme,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ders Alanı,yorum,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ders Alanı,deneme,platform_beyani,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,HemenHoca,kimlik,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,HemenHoca,belge,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,HemenHoca,adli_sicil,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,HemenHoca,odeme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,HemenHoca,yorum,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,HemenHoca,deneme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Dersveral,kimlik,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Dersveral,belge,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Dersveral,adli_sicil,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Dersveral,odeme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Dersveral,yorum,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Dersveral,deneme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Armut,kimlik,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Armut,belge,platform_beyani,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Armut,adli_sicil,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Armut,odeme,platform_beyani,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Armut,yorum,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Armut,deneme,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,GoStudent,kimlik,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,GoStudent,belge,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,GoStudent,adli_sicil,platform_beyani,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,GoStudent,odeme,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,GoStudent,yorum,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,GoStudent,deneme,platform_sunuyor,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ek Ders,kimlik,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ek Ders,belge,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ek Ders,adli_sicil,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ek Ders,odeme,taraflara_birakilmis,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ek Ders,yorum,platform_kontrolu,1,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+guven,Özel Ek Ders,deneme,sayfada_yazmiyor,0,,,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+arama_odeme,Armut,,,,"Talep açılır, teklif seçilir",Teklif almak ücretsiz; sözleşmeye göre ders bedeli dersten sonra doğrudan öğretmene,,,,,,lemma-armut-ozel-ders-alani-karsilastirma,2026-12-14
+arama_odeme,Özel Ders Alanı,,,,Profil seçilir ya da talep açılır,İlanda taraflar arasında; akademi paketinde platform aktarıyor,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+arama_odeme,Tutoryum,,,,Kategori ilanlarından seçilir,Üyelik ücretsiz; ödeme doğrudan eğitmene,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+arama_odeme,Dersveral,,,,Şehir ve ders listelerinden seçilir,Platform hesabı ve ayrı ödeme hükümleri sözleşmede,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+arama_odeme,HemenHoca,,,,Mesaj gönderilir ya da talep açılır,Ücret öğretmenle belirlenir,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-12-04
+arama_odeme,ÖğretmenBulun,,,,İlandan öğretmene ulaşılır,İletişim ücretsiz; ders ödeme yolu teyit edilemedi,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-09-23
+arama_odeme,Öğretmenly,,,,Kategori ilanlarından seçilir,Ücret öğretmenle belirlenir; üyelik bedeli teyit edilemedi,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-09-23
+arama_odeme,ozelders.com,,,,Arama sonuçlarından ilan seçilir,Üyelik ücretsiz; ders ödeme yolu teyit edilemedi,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-09-23
+arama_odeme,gigbi,,,,Teklifler arasından seçilir,Platform bedeli ve ders ödemesi teyit edilemedi,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-09-23
+arama_odeme,ozeldersilan,,,,Şehir listesindeki ilanlardan seçilir,Üyelik bedeli ve ders ödemesi teyit edilemedi,,,,,,lgs-matematik-ogretmeni-bulma-platformlari,2026-09-23
+ucret,Tutoryum,,,,,,1000,1500,2000,60,orta değer,lgs-ozel-ders-dakika-ucret-karsilastirma,2026-12-04
+ucret,Öğretmenly,,,,,,800,1000,1500,,ortanca,lgs-ozel-ders-dakika-ucret-karsilastirma,2026-12-11
+ucret,Özel Ek Ders,,,,,,600,900,1250,,ortanca,lgs-ozel-ders-dakika-ucret-karsilastirma,2026-12-04
+ucret,KursBul,,,,,,700,1100,1500,,ortanca,lgs-ozel-ders-dakika-ucret-karsilastirma,2026-12-04
+ucret,Armut,,,,,,600,,2000,,talebe bağlı aralık,lgs-ozel-ders-dakika-ucret-karsilastirma,2026-12-04
+ucret,GoStudent,,,,,,763.38,,833.58,50,üyelik tarifesi,lgs-ozel-ders-dakika-ucret-karsilastirma,2026-12-04
